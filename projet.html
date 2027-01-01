@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalcPro | Smart Calculator</title>
+    <link rel="stylesheet" href="projet.css">
+    <script src="projet.js"></script>
+</head>
+<body>
+    <h1 class="ch">ilyeeeess company</h1>
+    
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">C</span>
+            <span>CalcPro</span>
+        </div>
+        <span class="header-tag">SMART CALCULATOR</span>
+    </header>
+
+    <main>
+        <div class="intro">
+            <span class="tag">SIMPLE · FAST · ACCURATE</span>
+            <h1>Calculate with<br><span>confidence.</span></h1>
+            <p>A simple and powerful calculator for your everyday calculations.</p>
+        </div>
+
+        <section class="calculator">
+
+            <div class="card-header">
+                <div>
+                    <h2>Calculator</h2>
+                    <p>Enter your numbers below</p>
+                </div>
+                <div class="calculator-icon">⌗</div>
+            </div>
+
+            <form id="calculator-form">
+
+                <label for="number-a">FIRST NUMBER</label>
+                <input
+                    type="number"
+                    id="number-a"
+                    placeholder="Enter first number"
+                    step="any"
+                    required
+                >
+
+                <label for="number-b">SECOND NUMBER</label>
+                <input
+                    type="number"
+                    id="number-b"
+                    placeholder="Enter second number"
+                    step="any"
+                    required
+                >
+
+                <label>SELECT OPERATION</label>
+
+                <div class="operations">
+                    <button type="button" class="op active" data-op="+">
+                        <span>+</span>
+                        <small>Add</small>
+                    </button>
+
+                    <button type="button" class="op" data-op="-">
+                        <span>−</span>
+                        <small>Subtract</small>
+                    </button>
+
+                    <button type="button" class="op" data-op="*">
+                        <span>×</span>
+                        <small>Multiply</small>
+                    </button>
+
+                    <button type="button" class="op" data-op="/">
+                        <span>÷</span>
+                        <small>Divide</small>
+                    </button>
+                </div>
+
+                <button type="submit" class="calculate">
+                    Calculate Result <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="result-box">
+                <div>
+                    <p class="result-title">YOUR RESULT</p>
+                    <h2 id="result">0</h2>
+                    <p id="message">Your answer will appear here.</p>
+                </div>
+                <div class="result-icon">=</div>
+            </div>
+
+            <div class="footer-info">
+                <span class="status-dot"></span>
+                Powered by C Programming Language
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            © 2027 CalcPro · Academic Mini Project
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
