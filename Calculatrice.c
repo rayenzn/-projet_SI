@@ -31,6 +31,58 @@ int main() {
         printf("============================\n");
         printf("Entrez votre choix : ");
         scanf("%d", &choix);
+        if (choix >= 1 && choix <= 6) {
+
+            printf("Entrez le premier nombre : ");
+            scanf("%lf", &num1);
+
+            printf("Entrez le deuxieme nombre : ");
+            scanf("%lf", &num2);
+
+            switch (choix) {
+
+                case 1:
+                    resultat = addition(num1, num2);
+                    printf("Resultat = %.2lf\n", resultat);
+                    break;
+
+                case 2:
+                    resultat = soustraction(num1, num2);
+                    printf("Resultat = %.2lf\n", resultat);
+                    break;
+
+                case 3:
+                    resultat = multiplication(num1, num2);
+                    printf("Resultat = %.2lf\n", resultat);
+                    break;
+
+                case 4:
+                    if (num2 != 0) {
+                        resultat = division(num1, num2);
+                        printf("Resultat = %.2lf\n", resultat);
+                    } else {
+                        printf("Erreur : Division par zero !\n");
+                    }
+                    break;
+
+                case 5:
+                    if ((int)num2 != 0) {
+                        printf("Resultat = %d\n",
+                        modulo((int)num1, (int)num2));
+                    } else {
+                        printf("Erreur : Modulo par zero !\n");
+                    }
+                    break;
+
+                case 6:
+                    resultat = puissance(num1, num2);
+                    printf("Resultat = %.2lf\n", resultat);
+                    break;
+            }
+
+        } else if (choix != 0) {
+            printf("Choix invalide ! Reessayez.\n");
+        }
     } while (choix != 0);
 
     printf("Calculatrice fermee. Au revoir !\n");
@@ -52,4 +104,11 @@ double multiplication(double a, double b) {
 
 double division(double a, double b) {
     return a / b;
+}
+int modulo(int a, int b) {
+    return a % b;
+}
+
+double puissance(double a, double b) {
+    return pow(a, b);
 }
